@@ -1,0 +1,21 @@
+div.container {
+	text-align: center;
+}
+
+ul.myUL {
+	display: inline-block;
+	text-align: left;
+}
+
+form  {
+	width: 10%;
+	margin: 0 auto;
+}
+
+body  {
+	background-image: url("C:/Users/ASUS/Downloads/97399428-46f8-418e-9997-e14f96b83c2d.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-color: floralwhite;
+}
